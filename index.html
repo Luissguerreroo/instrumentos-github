@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instrumentos Musicales Colmenares</title>
+    
+    <link rel="icon" href="./img/icono.ico" type="image/x-icon">
+    <!-- //////////////////////////////////////////////////////////////// -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css">
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="stylesheet" href="./css/menu-footer.css">
+    <link rel="stylesheet" href="./css/carrito.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+    <link rel="stylesheet" href="./css/nav-footer-responsive.css">
+</head>
+
+<body>
+
+    <header class="menu">
+
+
+        <div class="menu-sup">
+            <div class="menu-sup-ctn">
+                <div class="menu-items">
+                    <a href="https://www.facebook.com/colmemusic?locale=es_LA"><img src="img/facebook.svg" alt=""></a>
+                    <a href="https://www.instagram.com/colmenares_instrumentos/"><img src="img/instagram.svg"
+                            alt=""></a>
+                    <a href="https://www.tiktok.com/@colmenarescix?_t=8rjL0mUXrvz&_r=1"><img src="img/tiktok.svg"
+                            alt=""></a>
+                    <a href="https://www.youtube.com/channel/UCBYloQzyO20TZfttyNlC_Lg"><img src="img/youtube.svg"
+                            alt=""></a>
+                </div>
+                <div class="menu-telf">
+                    <img src="./img/phone.svg" alt="">
+                    <a href="tel:+51979224000">979 224 000</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-inf">
+
+            <div class="menu-inf-ctn">
+
+                <div class="menu-hamburger" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <div class="menu-logo">
+                    <a href="index.html"><img src="img/logo.png" alt=""></a>
+                </div>
+
+                <div class="menu-links">
+
+                    <ul class="menu-dp">
+                        <li><a href="index.html" class="selected">Inicio</a></li>
+                        <li class="dropdown">
+                            <a href="./html/mision-vision.html">Nosotros <span class="dropdown-icon">▼</span></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="./html/mision-vision.html#myv">Misión y Visión</a></li>
+                                <li><a href="./html/mision-vision.html#ubicacion">Ubicación</a></li>
+
+                            </ul>
+                        </li>
+                        <li class="dropdown">
+                            <a href="">Categorías <span class="dropdown-icon">▼</span></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="html/guitarras.html">Guitarras</a></li>
+                                <li><a href="html/ukeleles.html">Ukeleles</a></li>
+                                <li><a href="html/violines.html">Violines</a></li>
+                                <li><a href="html/teclados.html">Teclados</a></li>
+                                <li><a href="html/baterias.html">Baterias</a></li>
+                                <li><a href="html/accesorios.html">Accesorios</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#footer">Contacto</a></li>
+                    </ul>
+                </div>
+
+
+                <div class="menu-perfil">
+                    <span class="cart-icon" onclick="toggleModal()"><img src="./img/cart.svg" alt=""></span>
+                    <a href="./html/login.html"><img src="./img/user.svg" alt=""></a>
+                </div>
+            </div>
+        </div>
+
+
+
+    </header>
+
+    <!-- ////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////MODAL DEL CARRITO///////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////// -->
+    <div class="modal" id="cartModal">
+        <div class="modal-header">
+            <h2>Carrito de Compras</h2>
+            <span class="close" onclick="toggleModal()">×</span>
+        </div>
+        <div id="cartItems">
+            <!-- Los productos se agregarán aquí dinámicamente -->
+        </div>
+        <div class="modal-footer">
+            <div class="total-price" id="totalPrice"><b>Total:</b> S/0.00</div>
+            <button onclick="checkout()">Pagar</button>
+        </div>
+    </div>
+
+    <!-- ////////////////////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////FIN MODAL DEL CARRITO///////////////////////////////////
+//////////////////////////////////////////////////////////////////////////////////////////// -->
+
+
+
+    <section class="hero">
+        <div class="galeria-ctn">
+
+            <div class="swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide"> <img
+                            src="https://audiomusica.vtexassets.com/assets/vtex.file-manager-graphql/images/3e7f3980-efc8-4ed3-a68d-62a78b94d633___3c998c9e715682ba04e97fd3ad8bbbb8.gif"
+                            alt="Imagen 1"> </div>
+                    <div class="swiper-slide"> <img
+                            src="https://audiomusica.vtexassets.com/assets/vtex.file-manager-graphql/images/72c8ef3a-b9b6-47b1-ba27-d99dc0680da1___21e79428ea9381773fcb35a749752321.gif"
+                            alt="Imagen 2"> </div>
+                    <div class="swiper-slide"> <img
+                            src="https://audiomusica.vtexassets.com/assets/vtex.file-manager-graphql/images/ca5a5625-1021-417a-8507-368abc56fbeb___0372f16edf152f87106ba0854b9c68f9.gif"
+                            alt="Imagen 2"> </div>
+                </div>
+
+                <!-- Paginación -->
+                <div class="swiper-pagination"></div>
+
+                <!-- Navegación (flechas) opcional -->
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="informacion">
+        <div class="container">
+            <div class="grid">
+                <div class="col">
+                    <div class="card">
+                        <img src="./img/envio.svg" alt="Envíos" class="icon">
+                        <div class="card-body">
+                            <h5 class="card-title">Envíos a todo el Perú</h5>
+                            <h6 class="card-subtitle">Rápido y seguro</h6>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card">
+                        <img src="./img/contact.svg" alt="Contáctanos" class="icon">
+                        <div class="card-body">
+                            <h5 class="card-title">Contáctanos</h5>
+                            <h6 class="card-subtitle">(+51) 979 224 000</h6>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card">
+                        <img src="./img/horario.svg" alt="Horarios" class="icon">
+                        <div class="card-body">
+                            <h5 class="card-title">Horarios de atención</h5>
+                            <h6 class="card-subtitle">Lunes a sábado de 10am a 8pm</h6>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card">
+                        <img src="./img/ubicacion.svg" alt="Ubicación" class="icon">
+                        <div class="card-body">
+                            <h5 class="card-title">Encuéntranos</h5>
+                            <b>CHICLAYO</b>
+                            <h6 class="card-subtitle">Av. Juan Cuglivan #884</h6>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="productos">
+        <div class="productos-ctn">
+            <p id="productos" class="produ-title">Categorías</p>
+
+            <div class="products-cards">
+                <div class="card-hover">
+                    <img src="./img/guitarras.png" alt="Imagen de ejemplo">
+                    <div class="overlay">
+                        <a href="./html/guitarras.html">Guitarras</a>
+                    </div>
+                </div>
+
+                <div class="card-hover">
+                    <img src="./img/ukeleles.png" alt="Imagen de ejemplo">
+                    <div class="overlay">
+                        <a href="./html/ukeleles.html">Ukeleles</a>
+                    </div>
+                </div>
+
+                <div class="card-hover">
+                    <img src="./img/violines.png" alt="Imagen de ejemplo">
+                    <div class="overlay">
+                        <a href="./html/violines.html">Violines</a>
+                    </div>
+                </div>
+
+                <div class="card-hover">
+                    <img src="./img/teclados.png" alt="Imagen de ejemplo">
+                    <div class="overlay">
+                        <a href="./html/teclados.html">Teclados</a>
+                    </div>
+                </div>
+
+                <div class="card-hover">
+                    <img src="./img/baterias.png" alt="Imagen de ejemplo">
+                    <div class="overlay">
+                        <a href="./html/baterias.html">Baterías</a>
+                    </div>
+                </div>
+                <div class="card-hover">
+                    <img src="./img/accesorios.png" alt="Imagen de ejemplo">
+                    <div class="overlay">
+                        <a href="./html/accesorios.html">Accesorios</a>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+
+        <div id="footer" class="footer-ctn">
+            <div class="ft-logo">
+                <img src="./img/logonar.png" alt="">
+            </div>
+            <div class="ft-info">
+                <p class="ft-inf-title">Menu</p>
+                <a href="html/mision-vision.html">Nosotros</a>
+                <a href="html/mision-vision.html#myv">Misión y Visión</a>
+                <a href="html/mision-vision.html#compromiso">Compromiso</a>
+                <a href="html/mision-vision.html#ubicacion">Ubicación</a>
+                <a href="index.html#productos">Categorias</a>
+
+            </div>
+
+            <div class="ft-redes">
+
+                <p class="ft-title">Contacto</p>
+
+                <div class="redes-items">
+
+                    <div class="face">
+                        <img class="redes-icon" src="./img/wsp.svg" alt="">
+                        <a class="a-redes" href="https://wa.me/979224000">Whatsapp</a>
+                    </div>
+
+                    <div class="face">
+                        <img class="redes-icon" src="./img/facebook.svg" alt="">
+                        <a class="a-redes" href="https://www.facebook.com/colmemusic?locale=es_LA">Facebook</a>
+                    </div>
+
+                    <div class="insta">
+                        <img class="redes-icon" src="./img/instagram.svg" alt="">
+                        <a class="a-redes" href="https://www.instagram.com/colmenares_instrumentos/">Instagram</a>
+                    </div>
+                    <div class="ttk">
+                        <img class="redes-icon" src="./img/tiktok.svg" alt="">
+                        <a class="a-redes" href="https://www.tiktok.com/@colmenarescix?_t=8rjL0mUXrvz&_r=1">TikTok</a>
+                    </div>
+                    <div class="yout">
+                        <img class="redes-icon" src="./img/youtube.svg" alt="">
+                        <a class="a-redes" href="https://www.youtube.com/channel/UCBYloQzyO20TZfttyNlC_Lg">Youtube</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="ft-book">
+                <p class="ft-title">Libro de Reclamaciones</p>
+                <a href="https://enlinea.indecopi.gob.pe/reclamavirtual/#/"> <img src="./img/libro.svg" alt=""></a>
+                <p class="copy">
+                    &copy; 2024 Colmenares. Todos los <br>derechos reservados.
+                </p>
+
+            </div>
+
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+    <script src="./js/carrito.js"></script>
+</body>
+
+</html>
